@@ -1,0 +1,59 @@
+PROYECTO MULTIMEDIA - CURSO 2025/2026
+Autores: Víctor Astray Roma y Jesús Callejas Soto
+Título: Media Station Pro
+
+DESCRIPCIÓN
+
+Aplicación de escritorio que integra un reproductor multimedia universal
+basado en VLC y una suite de herramientas de compresión de vídeo y
+extracción de audio utilizando FFmpeg.
+
+Este proyecto ha sido desarrollado como práctica para la asignatura de
+Multimedia de la Escuela Superior de Informática de Ciudad Real (UCLM).
+
+ESTRUCTURA DEL PROYECTO
+
+main.py            : Código fuente principal de la aplicación.
+
+ffmpeg.exe         : Motor de compresión portable (¡No borrar!).
+
+requirements.txt   : Lista de librerías necesarias.
+
+Memoria.pdf        : Documentación técnica del proyecto.
+
+REQUISITOS DEL SISTEMA
+
+Python 3.10 o superior instalado.
+
+VLC Media Player instalado en el sistema.
+
+La aplicación utiliza los códecs de VLC para reproducir contenido.
+
+Si no lo tiene instalado, descárguelo en: https://www.videolan.org/
+
+Sistema Operativo: Windows 10 u 11 (64 bits).
+
+INSTALACIÓN RÁPIDA
+
+La aplicación es portable, pero requiere instalar dos librerías de Python
+para la interfaz gráfica y el control de vídeo.
+
+Abra una terminal (CMD o PowerShell) en esta carpeta.
+
+Ejecute el siguiente comando:
+
+pip install -r requirements.txt
+
+(Esto instalará automáticamente 'customtkinter' y 'python-vlc')
+
+EJECUCIÓN
+
+Una vez instaladas las librerías, ejecute el archivo principal:
+
+python main.py
+
+NOTAS SOBRE EL COMPRESOR
+
+El archivo 'ffmpeg.exe' incluido en esta carpeta es esencial para que
+funcione la pestaña de "Comporesión". No requiere instalación adicional,
+la aplicación lo detectará y utilizará automáticamente.
